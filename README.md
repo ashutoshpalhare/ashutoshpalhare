@@ -95,7 +95,7 @@ My approach to AI-assisted development is simple: **AI can accelerate the work; 
     <td width="50%" valign="top">
       <h3>🪐 AP VERSE</h3>
       <p>A visual personal universe and gallery experience, built as a client-side web project.</p>
-      <a href="https://ashutoshpalhare.github.io/ap-verse/">Live Demo</a> · <a href="https://github.com/ashutoshpalhare/ap-verse">Source Code</a>
+      <a href="https://ashutoshpalhare.github.io/verse/">Live Demo</a> · <a href="https://github.com/ashutoshpalhare/verse">Source Code</a>
     </td>
     <td width="50%" valign="top">
       <h3>🧰 AP Digital Headquarters</h3>
