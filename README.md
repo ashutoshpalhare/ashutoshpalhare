@@ -38,6 +38,12 @@ My approach to AI-assisted development is simple: **AI can accelerate the work; 
 ## ⚡ What I Build With
 
 <div align="center">
+  <img src="./BRAND/assets/build-stack.svg" alt="Technology workflow illustration showing frontend, backend, data and AI tools" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
 
   **Frontend & Languages**
 
