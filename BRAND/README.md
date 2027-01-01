@@ -1,23 +1,31 @@
 # Brand & Professional Identity
 
-A concise, consistent source for public professional information used across profiles, bios, introductions, and applications.
+A concise source for public professional information used across profiles, bios, introductions, and applications.
 
 ## Current positioning
 
-**Full-Stack Developer · AI-Assisted Product Builder**
+**Frontend-first Full-Stack Developer · AI-Assisted Product Builder**
 
 I build and ship practical web experiences, work across frontend and backend integration, and use AI tools to accelerate research and implementation while remaining responsible for architecture, debugging, testing, and quality.
 
 ## Public profiles
+
 - [GitHub](https://github.com/ashutoshpalhare)
 - [Portfolio](https://ashutoshpalhare.github.io/)
 - [LinkedIn](https://www.linkedin.com/in/ashutoshpalhare/)
 
-## Documents to maintain
-- [ ] Short bio (one paragraph)
-- [ ] Detailed professional bio
-- [ ] Resume summary
-- [ ] Project introduction
-- [ ] Speaking / teaching introduction
+## Visual identity
 
-Keep private contact details, identity documents, and personal records out of this public repository.
+- Graphite / near-black surfaces with orange accents.
+- [Profile hero artwork](./assets/ap-hero.svg)
+- [Technology stack overview](./assets/skills-map.svg)
+- [Build workflow illustration](./assets/build-stack.svg)
+- [Generated GitHub profile cards](./cards/)
+- [Profile card engine documentation](./PROFILE-CARD-ENGINE.md)
+
+## Maintenance rules
+
+- Keep skill categories deduplicated and distinguish hands-on exposure from proficiency.
+- Use self-hosted SVG assets where practical; avoid unnecessary third-party badge dependencies.
+- Keep public profile details consistent with the canonical portfolio and repositories.
+- Keep private contact details, identity documents, and personal records out of this public repository.
