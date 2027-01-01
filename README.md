@@ -106,6 +106,10 @@ My approach to AI-assisted development is simple: **AI can accelerate the work; 
 </table>
 
 <div align="center">
+  <img src="./BRAND/cards/projects.svg" width="100%" alt="Featured projects with live GitHub repository metadata" />
+</div>
+
+<div align="center">
   <a href="https://github.com/ashutoshpalhare?tab=repositories"><img src="https://img.shields.io/badge/Explore-All%20Repositories-FF7139?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/></a>
 </div>
 
@@ -135,9 +139,11 @@ This profile repository is more than a README — it is the public index for my 
   <img src="./BRAND/cards/contributions.svg" width="100%" alt="GitHub contribution calendar" />
   <br/><br/>
   <img src="./BRAND/cards/languages.svg" width="100%" alt="Programming language distribution across public repositories" />
+  <br/><br/>
+  <img src="./BRAND/cards/activity.svg" width="100%" alt="Recent public GitHub activity timeline" />
 </div>
 
-<sub>Self-hosted SVG cards, refreshed automatically from GitHub. Metrics are sourced from GitHub's API; unavailable data is never replaced with sample values. [How it works](./BRAND/PROFILE-CARD-ENGINE.md).</sub>
+<sub>Self-hosted SVG cards, refreshed automatically from GitHub. Metrics and public events are sourced from GitHub's APIs; unavailable data is never replaced with sample values. [How it works](./BRAND/PROFILE-CARD-ENGINE.md).</sub>
 
 ---
 
