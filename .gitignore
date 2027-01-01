@@ -28,3 +28,6 @@
 /**/*.gif
 /**/*.webp
 /**/*.svg
+
+# SVG is source text, not a binary asset; keep generated profile cards tracked.
+!BRAND/cards/*.svg
