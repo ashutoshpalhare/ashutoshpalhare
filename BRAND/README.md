@@ -18,6 +18,8 @@ I build and ship practical web experiences, work across frontend and backend int
 
 - Graphite / near-black surfaces with orange accents.
 - [Profile hero artwork](./assets/ap-hero.svg)
+- [AP Digital Headquarters map](./assets/headquarters.svg)
+- [Self-hosted social icons](./assets/social/)
 - [Technology stack overview](./assets/skills-map.svg)
 - [Build workflow illustration](./assets/build-stack.svg)
 - [Generated GitHub profile cards](./cards/)
