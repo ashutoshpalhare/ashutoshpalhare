@@ -100,7 +100,7 @@ def shell(title: str, subtitle: str, body: str, height: int = 250) -> str:
 <text x="1068" y="42" fill="{MUTED}" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11">{esc(subtitle)}</text>
 {body}
 <text x="32" y="{height-18}" fill="#706a65" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="1.4">AP / DIGITAL HEADQUARTERS</text>
-<text x="1068" y="{height-18}" fill="#706a65" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="10">LIVE GITHUB DATA · {datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")}</text>
+<text x="1068" y="{height-18}" fill="#706a65" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="10">GITHUB API SNAPSHOT · {datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")}</text>
 </svg>'''
 
 
