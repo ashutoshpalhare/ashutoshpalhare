@@ -54,7 +54,8 @@ query($login: String!) {
     repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC,
       orderBy: {field: UPDATED_AT, direction: DESC}) {
       nodes {
-        name stargazerCount forkCount
+        name description url homepageUrl updatedAt stargazerCount forkCount
+        primaryLanguage { name color }
         languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
           edges { size node { name color } }
         }
@@ -189,14 +190,134 @@ def render_overview(user: dict) -> str:
     return shell("AP / Builder Overview", "PUBLIC GITHUB PROFILE", body, 275)
 
 
+
+FEATURED_PROJECTS = {
+    "craftc": ("C / C++ LEARNING", "Structured lessons and practical learning resources."),
+    "RepoLens": ("GITHUB DEVELOPER TOOL", "Explore repositories, branches, files, and project activity."),
+    "ap-verse": ("VISUAL WEB EXPERIENCE", "A client-side visual universe and personal gallery."),
+    "ashutoshpalhare": ("DIGITAL HEADQUARTERS", "Projects, open-source work, developer resources, and AP Vault."),
+}
+
+
+def load_activity() -> tuple[list[dict] | None, str | None]:
+    try:
+        events = request_json(
+            f"https://api.github.com/users/{USERNAME}/events/public?per_page=30"
+        )
+        if not isinstance(events, list):
+            return None, "GitHub returned an unexpected events response"
+        return events, None
+    except (urllib.error.URLError, TimeoutError, ValueError, OSError) as exc:
+        return None, f"Public activity unavailable ({type(exc).__name__})"
+
+
+def event_label(event: dict) -> tuple[str, str] | None:
+    kind = event.get("type", "")
+    payload = event.get("payload") or {}
+    if kind == "PushEvent":
+        commits = payload.get("commits") or []
+        count = payload.get("size") or len(commits)
+        detail = f"Pushed {count} commit{'s' if count != 1 else ''}"
+        if commits and commits[0].get("message"):
+            detail += f" · {commits[0]['message'].splitlines()[0][:58]}"
+        return "PUSH", detail
+    if kind == "PullRequestEvent":
+        pr = payload.get("pull_request") or {}
+        return "PULL REQUEST", f"{payload.get('action', 'updated').title()} · {(pr.get('title') or 'Pull request')[:70]}"
+    if kind == "IssuesEvent":
+        issue = payload.get("issue") or {}
+        return "ISSUE", f"{payload.get('action', 'updated').title()} · {(issue.get('title') or 'Issue')[:70]}"
+    if kind == "IssueCommentEvent":
+        issue = payload.get("issue") or {}
+        return "DISCUSSION", f"Commented · {(issue.get('title') or 'Issue discussion')[:70]}"
+    if kind == "CreateEvent":
+        ref_type = payload.get("ref_type") or "repository item"
+        return "CREATED", f"Created {ref_type} · {(payload.get('ref') or payload.get('description') or '')[:55]}"
+    if kind == "ReleaseEvent":
+        release = payload.get("release") or {}
+        return "RELEASE", f"{payload.get('action', 'published').title()} · {(release.get('name') or release.get('tag_name') or 'Release')[:65]}"
+    if kind == "WatchEvent":
+        return "STARRED", "Starred a public repository"
+    if kind == "ForkEvent":
+        return "FORKED", "Forked a public repository"
+    return None
+
+
+def render_activity(events: list[dict] | None, error: str | None) -> str:
+    if events is None:
+        return unavailable("Open Source Activity", error or "Activity source unavailable")
+    rows = []
+    for event in events:
+        label = event_label(event)
+        if not label:
+            continue
+        category, detail = label
+        repo = (event.get("repo") or {}).get("name") or "GitHub"
+        try:
+            stamp = datetime.strptime(event["created_at"], "%Y-%m-%dT%H:%M:%SZ").strftime("%d %b")
+        except (KeyError, ValueError):
+            stamp = "DATE N/A"
+        rows.append((category, detail, repo, stamp))
+        if len(rows) == 5:
+            break
+    if not rows:
+        return unavailable("Open Source Activity", "No supported recent public events returned by GitHub")
+    body = []
+    for i, (category, detail, repo, stamp) in enumerate(rows):
+        y = 91 + i * 29
+        row_fill = PANEL if i % 2 == 0 else "#121212"
+        body.append(
+            f'<rect x="48" y="{y-15}" width="1004" height="24" rx="7" fill="{row_fill}"/>'
+            f'<text x="62" y="{y+1}" fill="{ORANGE}" font-size="10" font-weight="700" letter-spacing=".7" font-family="Arial">{esc(category)}</text>'
+            f'<text x="190" y="{y+1}" fill="{TEXT}" font-size="12" font-family="Arial">{esc(detail[:82])}</text>'
+            f'<text x="900" y="{y+1}" fill="{MUTED}" text-anchor="end" font-size="10" font-family="Arial">{esc(repo.split("/")[-1][:22])}</text>'
+            f'<text x="1030" y="{y+1}" fill="#817a74" text-anchor="end" font-size="10" font-family="Arial">{stamp}</text>'
+        )
+    return shell("Open Source Activity", "RECENT PUBLIC GITHUB EVENTS · LATEST 5", "".join(body), 270)
+
+
+def render_projects(user: dict | None) -> str:
+    if not user:
+        return unavailable("Featured Projects", "Repository metadata unavailable")
+    repos = {repo["name"].lower(): repo for repo in user["repositories"]["nodes"]}
+    selected = []
+    for name, (kind, summary) in FEATURED_PROJECTS.items():
+        repo = repos.get(name.lower())
+        if repo:
+            selected.append((repo, kind, summary))
+    if not selected:
+        return unavailable("Featured Projects", "No selected public repositories were returned")
+    cards = []
+    for i, (repo, kind, summary) in enumerate(selected[:4]):
+        x = 48 + (i % 2) * 510
+        y = 83 + (i // 2) * 82
+        language = (repo.get("primaryLanguage") or {}).get("name") or "Multi-language"
+        description = (repo.get("description") or summary).strip()
+        if len(description) > 76:
+            description = description[:73].rstrip() + "..."
+        stars = repo.get("stargazerCount", 0)
+        href = esc(repo.get("url") or f"https://github.com/{USERNAME}/{repo['name']}")
+        cards.append(
+            f'<a href="{href}"><rect x="{x}" y="{y}" width="486" height="70" rx="12" fill="{PANEL}" stroke="{BORDER}"/>'
+            f'<text x="{x+16}" y="{y+20}" fill="{ORANGE}" font-size="9" letter-spacing="1" font-family="Arial">{esc(kind)}</text>'
+            f'<text x="{x+16}" y="{y+42}" fill="{TEXT}" font-size="17" font-weight="700" font-family="Arial">{esc(repo["name"])}</text>'
+            f'<text x="{x+16}" y="{y+58}" fill="{MUTED}" font-size="10" font-family="Arial">{esc(description)}</text>'
+            f'<text x="{x+462}" y="{y+22}" fill="{TEXT}" text-anchor="end" font-size="10" font-family="Arial">★ {stars}</text>'
+            f'<text x="{x+462}" y="{y+43}" fill="#aaa39d" text-anchor="end" font-size="10" font-family="Arial">{esc(language[:16])}</text></a>'
+        )
+    return shell("Featured Projects", "SELECTED PUBLIC REPOSITORIES · LIVE METADATA", "".join(cards), 270)
+
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     data, error = load_data()
+    events, activity_error = load_activity()
     cards = {
         "overview.svg": render_overview(data) if data else unavailable("AP / Builder Overview", error or "Unknown error"),
         "stats.svg": render_stats(data) if data else unavailable("Contribution & Repository Metrics", error or "Unknown error"),
         "languages.svg": render_languages(data) if data else unavailable("Language Footprint", error or "Unknown error"),
         "contributions.svg": render_contributions(data) if data else unavailable("Contribution Universe", error or "Unknown error"),
+        "activity.svg": render_activity(events, activity_error),
+        "projects.svg": render_projects(data),
     }
     for filename, content in cards.items():
         (OUT / filename).write_text(content + "\n", encoding="utf-8")
