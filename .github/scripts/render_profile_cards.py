@@ -191,12 +191,29 @@ def render_overview(user: dict) -> str:
 
 
 
-FEATURED_PROJECTS = {
-    "craftc": ("C / C++ LEARNING", "Structured lessons and practical learning resources."),
-    "RepoLens": ("GITHUB DEVELOPER TOOL", "Explore repositories, branches, files, and project activity."),
-    "ap-verse": ("VISUAL WEB EXPERIENCE", "A client-side visual universe and personal gallery."),
-    "ashutoshpalhare": ("DIGITAL HEADQUARTERS", "Projects, open-source work, developer resources, and AP Vault."),
-}
+FEATURED_PROJECTS = [
+    ("craftc", "C / C++ LEARNING", "A beginner-focused C/C++ learning platform."),
+    ("RepoLens", "GITHUB DEVELOPER TOOL", "Explore repositories, branches, files, and activity."),
+    ("verse", "VISUAL WEB EXPERIENCE", "AP VERSE — a client-side visual gallery."),
+    ("SmritiTab", "BROWSER PRODUCTIVITY", "A customizable new-tab productivity workspace."),
+]
+
+
+def load_featured_projects() -> tuple[list[dict] | None, str | None]:
+    projects = []
+    for name, kind, summary in FEATURED_PROJECTS:
+        try:
+            repo = request_json(f"https://api.github.com/repos/{USERNAME}/{name}")
+            repo["_profile_kind"] = kind
+            repo["_profile_summary"] = summary
+            projects.append(repo)
+        except urllib.error.HTTPError as exc:
+            if exc.code == 404:
+                continue
+            return None, f"Repository metadata unavailable (HTTP {exc.code})"
+        except (urllib.error.URLError, TimeoutError, ValueError, OSError) as exc:
+            return None, f"Repository metadata unavailable ({type(exc).__name__})"
+    return projects, None
 
 
 def load_activity() -> tuple[list[dict] | None, str | None]:
@@ -216,8 +233,8 @@ def event_label(event: dict) -> tuple[str, str] | None:
     payload = event.get("payload") or {}
     if kind == "PushEvent":
         commits = payload.get("commits") or []
-        count = payload.get("size") or len(commits)
-        detail = f"Pushed {count} commit{'s' if count != 1 else ''}"
+        count = max(len(commits), payload.get("size") or 0, payload.get("distinct_size") or 0)
+        detail = f"Pushed {count} commit{'s' if count != 1 else ''}" if count else "Pushed repository updates"
         if commits and commits[0].get("message"):
             detail += f" · {commits[0]['message'].splitlines()[0][:58]}"
         return "PUSH", detail
@@ -276,30 +293,24 @@ def render_activity(events: list[dict] | None, error: str | None) -> str:
     return shell("Open Source Activity", "RECENT PUBLIC GITHUB EVENTS · LATEST 5", "".join(body), 270)
 
 
-def render_projects(user: dict | None) -> str:
-    if not user:
-        return unavailable("Featured Projects", "Repository metadata unavailable")
-    repos = {repo["name"].lower(): repo for repo in user["repositories"]["nodes"]}
-    selected = []
-    for name, (kind, summary) in FEATURED_PROJECTS.items():
-        repo = repos.get(name.lower())
-        if repo:
-            selected.append((repo, kind, summary))
-    if not selected:
+def render_projects(projects: list[dict] | None, error: str | None) -> str:
+    if projects is None:
+        return unavailable("Featured Projects", error or "Repository metadata unavailable")
+    if not projects:
         return unavailable("Featured Projects", "No selected public repositories were returned")
     cards = []
-    for i, (repo, kind, summary) in enumerate(selected[:4]):
+    for i, repo in enumerate(projects[:4]):
         x = 48 + (i % 2) * 510
         y = 83 + (i // 2) * 82
-        language = (repo.get("primaryLanguage") or {}).get("name") or "Multi-language"
-        description = (repo.get("description") or summary).strip()
+        language = repo.get("language") or "Multi-language"
+        description = (repo.get("description") or repo["_profile_summary"]).strip()
         if len(description) > 76:
             description = description[:73].rstrip() + "..."
-        stars = repo.get("stargazerCount", 0)
-        href = esc(repo.get("url") or f"https://github.com/{USERNAME}/{repo['name']}")
+        stars = repo.get("stargazers_count", 0)
+        href = esc(repo.get("html_url") or f"https://github.com/{USERNAME}/{repo['name']}")
         cards.append(
             f'<a href="{href}"><rect x="{x}" y="{y}" width="486" height="70" rx="12" fill="{PANEL}" stroke="{BORDER}"/>'
-            f'<text x="{x+16}" y="{y+20}" fill="{ORANGE}" font-size="9" letter-spacing="1" font-family="Arial">{esc(kind)}</text>'
+            f'<text x="{x+16}" y="{y+20}" fill="{ORANGE}" font-size="9" letter-spacing="1" font-family="Arial">{esc(repo["_profile_kind"])}</text>'
             f'<text x="{x+16}" y="{y+42}" fill="{TEXT}" font-size="17" font-weight="700" font-family="Arial">{esc(repo["name"])}</text>'
             f'<text x="{x+16}" y="{y+58}" fill="{MUTED}" font-size="10" font-family="Arial">{esc(description)}</text>'
             f'<text x="{x+462}" y="{y+22}" fill="{TEXT}" text-anchor="end" font-size="10" font-family="Arial">★ {stars}</text>'
@@ -307,17 +318,19 @@ def render_projects(user: dict | None) -> str:
         )
     return shell("Featured Projects", "SELECTED PUBLIC REPOSITORIES · LIVE METADATA", "".join(cards), 270)
 
+
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     data, error = load_data()
     events, activity_error = load_activity()
+    featured, featured_error = load_featured_projects()
     cards = {
         "overview.svg": render_overview(data) if data else unavailable("AP / Builder Overview", error or "Unknown error"),
         "stats.svg": render_stats(data) if data else unavailable("Contribution & Repository Metrics", error or "Unknown error"),
         "languages.svg": render_languages(data) if data else unavailable("Language Footprint", error or "Unknown error"),
         "contributions.svg": render_contributions(data) if data else unavailable("Contribution Universe", error or "Unknown error"),
         "activity.svg": render_activity(events, activity_error),
-        "projects.svg": render_projects(data),
+        "projects.svg": render_projects(featured, featured_error),
     }
     for filename, content in cards.items():
         (OUT / filename).write_text(content + "\n", encoding="utf-8")
