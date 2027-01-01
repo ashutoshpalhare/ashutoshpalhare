@@ -120,3 +120,15 @@ I work extremely well with modern AI tools (Claude, ChatGPT, Cursor, Lovable, Bo
   <br><br>
   <i>Thanks for stopping by! Let's build something awesome together 🚀</i>
 </div>
+
+
+---
+
+### 🧭 AP Vault
+
+A curated personal knowledge and digital-resource library — searchable Markdown, useful references, ideas, tools, and notes.
+
+- **[Open AP Vault](./AP-VAULT/README.md)**
+- [Browse all 15 collections](./AP-VAULT/INDEX.md)
+- [Organization rules](./AP-VAULT/CONTRIBUTING.md)
+- [Screenshot OCR intake workflow](./AP-VAULT/OCR-INGESTION.md)
