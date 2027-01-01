@@ -36,13 +36,13 @@ I use AI-assisted tools to accelerate exploration and implementation—not to ou
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://ashutoshpalhare.github.io/craftc/"><img src="./BRAND/assets/projects/craftc.svg" width="48" height="48" align="left" alt="CraftC icon" /></a>
+      <a href="https://ashutoshpalhare.github.io/craftc/"><img src="./BRAND/assets/projects/craftc.svg" width="64" height="64" align="left" alt="CraftC icon" /></a>
       <strong><a href="https://ashutoshpalhare.github.io/craftc/">CraftC</a></strong><br/>
       <sub>Structured C/C++ learning platform with lessons and practice.</sub><br/><br/>
       <a href="https://ashutoshpalhare.github.io/craftc/">Live Demo ↗</a> · <a href="https://github.com/ashutoshpalhare/craftc">Source Code ↗</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://ashutoshpalhare.github.io/RepoLens/"><img src="./BRAND/assets/projects/repolens.svg" width="48" height="48" align="left" alt="RepoLens icon" /></a>
+      <a href="https://ashutoshpalhare.github.io/RepoLens/"><img src="./BRAND/assets/projects/repolens.svg" width="64" height="64" align="left" alt="RepoLens icon" /></a>
       <strong><a href="https://ashutoshpalhare.github.io/RepoLens/">RepoLens</a></strong><br/>
       <sub>Browser-based GitHub repository explorer for developers.</sub><br/><br/>
       <a href="https://ashutoshpalhare.github.io/RepoLens/">Live Demo ↗</a> · <a href="https://github.com/ashutoshpalhare/RepoLens">Source Code ↗</a>
@@ -50,13 +50,13 @@ I use AI-assisted tools to accelerate exploration and implementation—not to ou
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://ashutoshpalhare.github.io/verse/"><img src="./BRAND/assets/projects/verse.svg" width="48" height="48" align="left" alt="AP VERSE icon" /></a>
+      <a href="https://ashutoshpalhare.github.io/verse/"><img src="./BRAND/assets/projects/verse.svg" width="64" height="64" align="left" alt="AP VERSE icon" /></a>
       <strong><a href="https://ashutoshpalhare.github.io/verse/">AP VERSE</a></strong><br/>
       <sub>A cinematic, client-side visual gallery and personal web experience.</sub><br/><br/>
       <a href="https://ashutoshpalhare.github.io/verse/">Live Demo ↗</a> · <a href="https://github.com/ashutoshpalhare/verse">Source Code ↗</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://ashutoshpalhare.github.io/SmritiTab/"><img src="./BRAND/assets/projects/smrititab.svg" width="48" height="48" align="left" alt="SmritiTab icon" /></a>
+      <a href="https://ashutoshpalhare.github.io/SmritiTab/"><img src="./BRAND/assets/projects/smrititab.svg" width="64" height="64" align="left" alt="SmritiTab icon" /></a>
       <strong><a href="https://ashutoshpalhare.github.io/SmritiTab/">SmritiTab</a></strong><br/>
       <sub>A customizable Chrome new-tab productivity workspace.</sub><br/><br/>
       <a href="https://ashutoshpalhare.github.io/SmritiTab/">Live Demo ↗</a> · <a href="https://github.com/ashutoshpalhare/SmritiTab">Source Code ↗</a>
@@ -89,26 +89,26 @@ This repository is the control centre for my knowledge, builds, community work, 
 <table align="center">
   <tr>
     <td align="center" width="20%">
-      <a href="./AP-VAULT/README.md"><img src="./BRAND/assets/nav/vault.svg" width="42" height="42" alt="AP Vault" /><br/><strong>AP Vault</strong></a><br/>
+      <a href="./AP-VAULT/README.md"><img src="./BRAND/assets/nav/vault.svg" width="48" height="48" alt="AP Vault" /><br/><strong>AP Vault</strong></a><br/>
       <sub>15 knowledge collections</sub>
     </td>
     <td align="center" width="20%">
-      <a href="./PROJECTS/README.md"><img src="./BRAND/assets/nav/projects.svg" width="42" height="42" alt="Projects" /><br/><strong>Projects</strong></a><br/>
+      <a href="./PROJECTS/README.md"><img src="./BRAND/assets/nav/projects.svg" width="48" height="48" alt="Projects" /><br/><strong>Projects</strong></a><br/>
       <sub>Builds &amp; live demos</sub>
     </td>
     <td align="center" width="20%">
-      <a href="./OPEN-SOURCE/README.md"><img src="./BRAND/assets/nav/opensource.svg" width="42" height="42" alt="Open Source" /><br/><strong>Open Source</strong></a><br/>
+      <a href="./OPEN-SOURCE/README.md"><img src="./BRAND/assets/nav/opensource.svg" width="48" height="48" alt="Open Source" /><br/><strong>Open Source</strong></a><br/>
       <sub>Issues, PRs &amp; reviews</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="20%"></td>
     <td align="center" width="20%">
-      <a href="./DEVELOPER-RESOURCES/README.md"><img src="./BRAND/assets/nav/resources.svg" width="42" height="42" alt="Developer Resources" /><br/><strong>Developer Resources</strong></a><br/>
+      <a href="./DEVELOPER-RESOURCES/README.md"><img src="./BRAND/assets/nav/resources.svg" width="48" height="48" alt="Developer Resources" /><br/><strong>Developer Resources</strong></a><br/>
       <sub>Guides &amp; learning paths</sub>
     </td>
     <td align="center" width="20%">
-      <a href="./BRAND/README.md"><img src="./BRAND/assets/nav/brand.svg" width="42" height="42" alt="Brand and Identity" /><br/><strong>Brand &amp; Identity</strong></a><br/>
+      <a href="./BRAND/README.md"><img src="./BRAND/assets/nav/brand.svg" width="48" height="48" alt="Brand and Identity" /><br/><strong>Brand &amp; Identity</strong></a><br/>
       <sub>Assets &amp; visual system</sub>
     </td>
   </tr>
