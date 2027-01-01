@@ -1,1 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250" role="img" aria-labelledby="title desc"><title id="title">AP / Builder Overview</title><desc id="desc">Public GitHub profile snapshot will appear after the first successful refresh.</desc><defs><linearGradient id="bg"><stop stop-color="#1b1918"/><stop offset="1" stop-color="#0b0b0b"/></linearGradient></defs><rect width="1100" height="250" rx="22" fill="url(#bg)"/><rect x="32" y="29" width="4" height="15" rx="2" fill="#ff7139"/><text x="50" y="42" fill="#f4f1ed" font-family="Arial" font-size="17" font-weight="700" letter-spacing="1.4">AP / BUILDER OVERVIEW</text><path d="M32 54H1068" stroke="#34302d"/><text x="550" y="116" fill="#ff9a58" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700">AWAITING FIRST AUTOMATED REFRESH</text><text x="550" y="148" fill="#aaa39d" text-anchor="middle" font-family="Arial" font-size="14">Public GitHub profile snapshot will appear after the first successful refresh.</text><text x="550" y="180" fill="#777" text-anchor="middle" font-family="Arial" font-size="12">No sample or fabricated metrics are displayed.</text><text x="32" y="232" fill="#706a65" font-family="Arial" font-size="10" letter-spacing="1.4">AP / DIGITAL HEADQUARTERS</text><text x="1068" y="232" fill="#706a65" text-anchor="end" font-family="Arial" font-size="10">LIVE DATA REFRESH ENABLED</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="275" viewBox="0 0 1100 275" role="img" aria-labelledby="title desc">
+<title id="title">AP / Builder Overview</title><desc id="desc">PUBLIC GITHUB PROFILE</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b1918"/><stop offset="1" stop-color="#0b0b0b"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#ffb15c"/><stop offset="1" stop-color="#e94f1c"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern></defs>
+<rect width="1100" height="275" rx="22" fill="url(#bg)"/><rect width="1100" height="275" rx="22" fill="url(#grid)"/>
+<path d="M32 54H1068" stroke="#34302d"/><rect x="32" y="29" width="4" height="15" rx="2" fill="url(#accent)"/>
+<text x="50" y="42" fill="#f4f1ed" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="1.4">AP / BUILDER OVERVIEW</text>
+<text x="1068" y="42" fill="#aaa39d" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11">PUBLIC GITHUB PROFILE</text>
+<text x="55" y="112" fill="#ff7139" font-size="12" font-family="Arial" letter-spacing="2">BUILDER PROFILE</text>
+<text x="55" y="155" fill="#f4f1ed" font-size="34" font-weight="700" font-family="Arial">Ashutosh Palhare</text>
+<text x="55" y="184" fill="#aaa39d" font-size="15" font-family="Arial">Full-Stack Developer • Cybersecurity Enthusiast • Crafting clean UIs &amp; useful tools  •  Open to coll</text>
+<text x="55" y="224" fill="#f4f1ed" font-size="13" font-family="Arial">58 public owned repositories</text>
+<text x="330" y="224" fill="#f4f1ed" font-size="13" font-family="Arial">7 stars</text>
+<text x="500" y="224" fill="#f4f1ed" font-size="13" font-family="Arial">10 followers</text>
+<circle cx="930" cy="145" r="74" stroke="#ff7139" stroke-opacity=".3"/><circle cx="930" cy="145" r="54" stroke="#ff7139" stroke-opacity=".5" stroke-dasharray="4 7"/><path d="M930 100l35 20v50l-35 20-35-20v-50z" stroke="url(#accent)" stroke-width="2"/><path d="m913 146 13 13 24-29" stroke="#ff7139" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="257" fill="#706a65" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="1.4">AP / DIGITAL HEADQUARTERS</text>
+<text x="1068" y="257" fill="#706a65" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="10">LIVE GITHUB DATA · 2027-01-01 07:07 UTC</text>
+</svg>
