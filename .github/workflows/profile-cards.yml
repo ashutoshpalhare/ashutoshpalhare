@@ -31,7 +31,7 @@ jobs:
 
       - name: Render cards from live GitHub data
         env:
-          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ashutoshpalhare
         run: python .github/scripts/render_profile_cards.py
 
