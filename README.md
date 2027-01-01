@@ -59,17 +59,33 @@ Explore the [project index](./PROJECTS/README.md) for project notes, live demos,
 
 This repository is the control centre for my knowledge, builds, community work, and professional identity.
 
-<div align="center">
-  <img src="./BRAND/assets/headquarters.svg" width="100%" alt="AP Digital Headquarters map showing five areas: AP Vault, Projects, Open Source, Developer Resources, and Brand & Identity" />
-</div>
-
-**Explore the headquarters**
-
-- [01 · AP Vault](./AP-VAULT/README.md) — 15 collections for knowledge, references, and digital resources.
-- [02 · Projects](./PROJECTS/README.md) — featured products, experiments, live demos, and build notes.
-- [03 · Open Source](./OPEN-SOURCE/README.md) — verified issues, pull requests, reviews, and contribution recognition.
-- [04 · Developer Resources](./DEVELOPER-RESOURCES/README.md) — technical references, guides, and learning paths.
-- [05 · Brand & Identity](./BRAND/README.md) — profile assets, visual identity, and automated cards.
+<table align="center">
+  <tr>
+    <td align="center" width="20%">
+      <a href="./AP-VAULT/README.md"><img src="./BRAND/assets/nav/vault.svg" width="42" height="42" alt="AP Vault" /><br/><strong>AP Vault</strong></a><br/>
+      <sub>15 knowledge collections</sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="./PROJECTS/README.md"><img src="./BRAND/assets/nav/projects.svg" width="42" height="42" alt="Projects" /><br/><strong>Projects</strong></a><br/>
+      <sub>Builds &amp; live demos</sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="./OPEN-SOURCE/README.md"><img src="./BRAND/assets/nav/opensource.svg" width="42" height="42" alt="Open Source" /><br/><strong>Open Source</strong></a><br/>
+      <sub>Issues, PRs &amp; reviews</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="20%"></td>
+    <td align="center" width="20%">
+      <a href="./DEVELOPER-RESOURCES/README.md"><img src="./BRAND/assets/nav/resources.svg" width="42" height="42" alt="Developer Resources" /><br/><strong>Developer Resources</strong></a><br/>
+      <sub>Guides &amp; learning paths</sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="./BRAND/README.md"><img src="./BRAND/assets/nav/brand.svg" width="42" height="42" alt="Brand and Identity" /><br/><strong>Brand &amp; Identity</strong></a><br/>
+      <sub>Assets &amp; visual system</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
