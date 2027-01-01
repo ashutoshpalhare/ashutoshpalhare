@@ -262,7 +262,7 @@ def event_label(event: dict) -> tuple[str, str] | None:
 
 def render_activity(events: list[dict] | None, error: str | None) -> str:
     if events is None:
-        return unavailable("Open Source Activity", error or "Activity source unavailable")
+        return unavailable("Recent GitHub Activity", error or "Activity source unavailable")
     rows = []
     for event in events:
         label = event_label(event)
@@ -278,7 +278,7 @@ def render_activity(events: list[dict] | None, error: str | None) -> str:
         if len(rows) == 5:
             break
     if not rows:
-        return unavailable("Open Source Activity", "No supported recent public events returned by GitHub")
+        return unavailable("Recent GitHub Activity", "No supported recent public events returned by GitHub")
     body = []
     for i, (category, detail, repo, stamp) in enumerate(rows):
         y = 91 + i * 29
@@ -290,7 +290,7 @@ def render_activity(events: list[dict] | None, error: str | None) -> str:
             f'<text x="900" y="{y+1}" fill="{MUTED}" text-anchor="end" font-size="10" font-family="Arial">{esc(repo.split("/")[-1][:22])}</text>'
             f'<text x="1030" y="{y+1}" fill="#817a74" text-anchor="end" font-size="10" font-family="Arial">{stamp}</text>'
         )
-    return shell("Open Source Activity", "RECENT PUBLIC GITHUB EVENTS · LATEST 5", "".join(body), 270)
+    return shell("Recent GitHub Activity", "RECENT PUBLIC EVENTS · LATEST 5", "".join(body), 270)
 
 
 def render_projects(projects: list[dict] | None, error: str | None) -> str:
