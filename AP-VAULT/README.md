@@ -2,7 +2,7 @@
 
 > **Your personal knowledge & digital asset universe.** One place. Everything worth keeping.
 
-Collect useful information, organize it intelligently, and retrieve it instantly. AP Vault is a curated Markdown knowledge base for tools, links, ideas, technical references, learning resources, media discoveries, and personal notes.
+Collect useful information, organize it intelligently, and retrieve it instantly. AP Vault is the knowledge engine of AP — Digital Headquarters: a curated, link-first Markdown library for tools, ideas, technical references, learning resources, media discoveries, and personal notes.
 
 ## Start here
 - [Master index](./INDEX.md)
@@ -28,13 +28,14 @@ Collect useful information, organize it intelligently, and retrieve it instantly
 - [Digital Assets](./14-Digital-Assets/README.md)
 - [Miscellaneous](./15-Miscellaneous/README.md)
 
-## Principles
+## Repository policy
 - Markdown is the default format for knowledge.
 - External assets are referenced by source URL; binaries are not added by default.
 - Preserve attribution, source context, and verification status.
 - Never publish secrets, private documents, or sensitive personal data.
-- Existing legacy files are retained until individually reviewed; nothing is silently deleted.
+- The former binary asset folders have been removed from the active branch; the backup branch is the recovery source for those files.
 
-Content will grow progressively as OCR batches and curated links are reviewed.
+## Content intake
+OCR text files and curated links are processed in batches. Imported material is classified, deduplicated, checked for sensitive data, and cross-linked before being added.
 
-[Back to profile](../README.md)
+[Back to Digital Headquarters](../README.md)

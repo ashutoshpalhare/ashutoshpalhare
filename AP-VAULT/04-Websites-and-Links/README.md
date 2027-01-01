@@ -9,6 +9,8 @@ A curated directory of useful websites, online utilities, reference portals, and
 - Media & Learning
 - Hosting, Domains & Infrastructure
 - Reference Sites
-- Legacy Links — unverified archive
+- [Legacy web links archive (2021)](./Legacy-Links-Archive-2021.md) — imported, unverified historical links
 
-Links are references, not endorsements. Old links imported from `Links Sheet/IMP links.txt` must be reviewed before being recommended; some may be obsolete, unsafe, or discontinued. [Resource template](../TEMPLATES/RESOURCE.md) · [← Vault index](../INDEX.md)
+Historical links are not endorsements. Verify ownership, destination, HTTPS, and current availability before use. Prefer official domains over shortened URLs.
+
+[Resource template](../TEMPLATES/RESOURCE.md) · [← Vault index](../INDEX.md)

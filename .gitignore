@@ -1,0 +1,30 @@
+# Keep the public knowledge repository text-first.
+# Large media and binary assets should be referenced by links instead.
+/*.apk
+/*.zip
+/*.7z
+/*.rar
+/**/*.apk
+/**/*.aab
+/**/*.ipa
+/**/*.exe
+/**/*.msi
+/**/*.dmg
+/**/*.iso
+/**/*.mp4
+/**/*.mov
+/**/*.psd
+/**/*.ai
+/**/*.ppt
+/**/*.pptx
+/**/*.doc
+/**/*.docx
+/**/*.xls
+/**/*.xlsx
+/**/*.pdf
+/**/*.jpg
+/**/*.jpeg
+/**/*.png
+/**/*.gif
+/**/*.webp
+/**/*.svg

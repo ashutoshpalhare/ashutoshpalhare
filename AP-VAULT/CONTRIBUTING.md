@@ -12,7 +12,7 @@
 - For images, record source page, creator, and licence/usage terms.
 - Do not add APKs, ZIPs, installers, videos, large images, or copyrighted media by default.
 - External links can disappear; preserve essential knowledge as text.
-- Existing legacy binaries require a separate review before any deletion.
+- Large binaries and personal media stay outside the active repository; use links when appropriate.
 
 ## Verification labels
 - **Verified:** checked against a reliable source.

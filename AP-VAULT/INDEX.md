@@ -18,7 +18,11 @@ Browse the vault by collection. Each category README is its landing page.
 | 12 | [Tricks & Jugaad](./12-Tricks-and-Jugaad/README.md) | shortcuts and practical workarounds |
 | 13 | [Learning Resources](./13-Learning-Resources/README.md) | courses, tutorials, roadmaps |
 | 14 | [Digital Assets](./14-Digital-Assets/README.md) | externally hosted visual references |
-| 15 | [Miscellaneous](./15-Miscellaneous/README.md) | inbox and discoveries |
+| 15 | [Miscellaneous](./15-Miscellaneous/README.md) | inbox, legacy notes, discoveries |
+
+## Migrated legacy material
+- [2021 links archive](./04-Websites-and-Links/Legacy-Links-Archive-2021.md)
+- [Legacy text notes](./15-Miscellaneous/Legacy-Notes.md)
 
 ## Maintenance
 - [Organization rules](./CONTRIBUTING.md)

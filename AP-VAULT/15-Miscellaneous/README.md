@@ -5,6 +5,7 @@ A temporary home for useful discoveries that do not yet have a confident categor
 ## Collections
 - Inbox & Unsorted Notes
 - Interesting Finds
+- [Legacy notes](./Legacy-Notes.md)
 - To Review
 - Archive Candidates
 
