@@ -125,16 +125,19 @@ This profile repository is more than a README — it is the public index for my 
 
 ---
 
-## 📈 GitHub Activity
+## 📈 Contribution Universe
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ashutoshpalhare&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF813F&icon_color=FF813F&text_color=E6E6E6&rank_icon=github" alt="GitHub profile statistics"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashutoshpalhare&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF813F&text_color=E6E6E6" alt="Most used languages"/>
+  <img src="./BRAND/cards/overview.svg" width="100%" alt="Live GitHub profile overview" />
+  <br/><br/>
+  <img src="./BRAND/cards/stats.svg" width="100%" alt="Verified GitHub contribution and repository metrics" />
+  <br/><br/>
+  <img src="./BRAND/cards/contributions.svg" width="100%" alt="GitHub contribution calendar" />
+  <br/><br/>
+  <img src="./BRAND/cards/languages.svg" width="100%" alt="Programming language distribution across public repositories" />
 </div>
 
-<div align="center">
-  <img width="72%" src="https://streak-stats.demolab.com?user=ashutoshpalhare&hide_border=true&background=0D1117&ring=FF813F&fire=FF813F&currStreakLabel=FF813F&sideLabels=E6E6E6&dates=999999&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/>
-</div>
+<sub>Self-hosted SVG cards, refreshed automatically from GitHub. Metrics are sourced from GitHub's API; unavailable data is never replaced with sample values. [How it works](./BRAND/PROFILE-CARD-ENGINE.md).</sub>
 
 ---
 
