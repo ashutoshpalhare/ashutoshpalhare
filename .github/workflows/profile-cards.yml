@@ -8,6 +8,7 @@ on:
     paths:
       - ".github/scripts/render_profile_cards.py"
       - ".github/workflows/profile-cards.yml"
+      - ".gitignore"
 
 permissions:
   contents: write
