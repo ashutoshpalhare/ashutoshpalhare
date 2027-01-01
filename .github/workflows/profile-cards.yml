@@ -1,4 +1,5 @@
 name: Refresh AP Profile Cards
+# Self-hosted SVGs; data comes from GitHub's GraphQL API only.
 
 on:
   schedule:
