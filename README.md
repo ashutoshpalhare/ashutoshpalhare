@@ -2,10 +2,10 @@
   <img src="./BRAND/assets/ap-hero.svg" alt="Ashutosh Palhare — AI-Assisted Full-Stack Developer" width="100%" />
 
   <p>
-    <a href="https://ashutoshpalhare.github.io/">Portfolio</a> ·
-    <a href="https://github.com/ashutoshpalhare">GitHub</a> ·
-    <a href="https://www.linkedin.com/in/ashutoshpalhare/">LinkedIn</a> ·
-    <a href="mailto:ap4education@gmail.com">Email</a>
+    <a href="https://ashutoshpalhare.github.io/" title="Portfolio"><img src="./BRAND/assets/social/web.svg" width="34" height="34" alt="Portfolio" /></a>&nbsp;
+    <a href="https://github.com/ashutoshpalhare" title="GitHub"><img src="./BRAND/assets/social/github.svg" width="34" height="34" alt="GitHub" /></a>&nbsp;
+    <a href="https://in.linkedin.com/in/ashutoshpalhare/" title="LinkedIn"><img src="./BRAND/assets/social/linkedin.svg" width="34" height="34" alt="LinkedIn" /></a>&nbsp;
+    <a href="mailto:ap4education@gmail.com" title="Email"><img src="./BRAND/assets/social/email.svg" width="34" height="34" alt="Email" /></a>
   </p>
 </div>
 
@@ -57,15 +57,19 @@ Explore the [project index](./PROJECTS/README.md) for project notes, live demos,
 
 ## AP Digital Headquarters
 
-This repository also organizes my projects, open-source contributions, learning notes, and curated resources.
+This repository is the control centre for my knowledge, builds, community work, and professional identity.
 
-| Section | Explore |
-|---|---|
-| **AP Vault** | [Knowledge collections and curated references](./AP-VAULT/README.md) |
-| **Projects** | [Project notes and build index](./PROJECTS/README.md) |
-| **Open Source** | [Contribution tracker and activity](./OPEN-SOURCE/README.md) |
-| **Developer Resources** | [Technical references and learning resources](./DEVELOPER-RESOURCES/README.md) |
-| **Brand** | [Professional identity and visual assets](./BRAND/README.md) |
+<div align="center">
+  <img src="./BRAND/assets/headquarters.svg" width="100%" alt="AP Digital Headquarters map showing five areas: AP Vault, Projects, Open Source, Developer Resources, and Brand & Identity" />
+</div>
+
+**Explore the headquarters**
+
+- [01 · AP Vault](./AP-VAULT/README.md) — 15 collections for knowledge, references, and digital resources.
+- [02 · Projects](./PROJECTS/README.md) — featured products, experiments, live demos, and build notes.
+- [03 · Open Source](./OPEN-SOURCE/README.md) — verified issues, pull requests, reviews, and contribution recognition.
+- [04 · Developer Resources](./DEVELOPER-RESOURCES/README.md) — technical references, guides, and learning paths.
+- [05 · Brand & Identity](./BRAND/README.md) — profile assets, visual identity, and automated cards.
 
 ---
 
