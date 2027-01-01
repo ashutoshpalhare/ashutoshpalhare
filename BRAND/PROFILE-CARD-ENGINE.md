@@ -36,3 +36,6 @@ GITHUB_TOKEN=your_token GITHUB_USERNAME=ashutoshpalhare python .github/scripts/r
 ```
 
 A fine-grained token is only needed for local runs and should have public repository read access. Never commit tokens.
+
+
+The technology stack artwork uses a self-hosted graphite/orange SVG layout with four categorized panels and 31 deduplicated technology labels. It has no external image or icon dependencies.
