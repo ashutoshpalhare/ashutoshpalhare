@@ -1,53 +1,151 @@
-# Ashutosh Palhare — AP
+<div align="center">
+  <img src="./BRAND/assets/ap-hero.svg" alt="Ashutosh Palhare — AI-Assisted Full-Stack Developer" width="100%" />
 
-**Full-Stack Developer · AI-Assisted Product Builder · Open-Source Contributor**
+  <br/>
 
-I build practical web products, experiment with emerging technology, and turn ideas into working software. My work spans frontend engineering, full-stack development, WordPress/PHP, developer tooling, and AI-assisted product workflows.
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=FF813F&center=true&vCenter=true&width=720&lines=Building+useful+digital+products;Frontend-first+%7C+Full-Stack+Engineering;AI-assisted+building%2C+human-led+decisions;Learn.+Build.+Ship.+Repeat." alt="Profile tagline animation" />
 
-- **Portfolio:** https://ashutoshpalhare.github.io/
-- **GitHub:** https://github.com/ashutoshpalhare
-- **LinkedIn:** https://www.linkedin.com/in/ashutoshpalhare/
-- **Email:** ap4education@gmail.com
+  <br/>
+
+  <a href="https://ashutoshpalhare.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-FF7139?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://github.com/ashutoshpalhare"><img src="https://img.shields.io/badge/GitHub-Follow-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="mailto:ap4education@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-FF7139?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/ashutoshpalhare/"><img src="https://img.shields.io/badge/LinkedIn-Connect-171717?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+</div>
+
+<br/>
+
+<img align="right" width="290" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Animated developer illustration"/>
+
+## Hey, I'm AP 👋
+
+I'm **Ashutosh Palhare**, an **AI-Assisted Full-Stack Developer** from India. I build practical web products, explore emerging technologies, and turn rough ideas into usable software.
+
+I’m frontend-first, but I enjoy working across the stack — from interface design and component architecture to APIs, data, integration, debugging, and deployment.
+
+My approach to AI-assisted development is simple: **AI can accelerate the work; engineering judgment owns the outcome.** I use tools like ChatGPT, Claude, Lovable, and Bolt to explore, prototype, and move faster while staying responsible for decisions, testing, and quality.
+
+- 🧩 Building web products, developer tools, and useful experiments.
+- ⚛️ Working primarily with React, JavaScript, TypeScript, PHP, and WordPress.
+- 🤖 Exploring AI-first workflows and product engineering.
+- 🌱 Learning continuously by building and contributing to open source.
+- ☕ Fun fact: *AI may write the first draft. I still review the diff.*
+
+<br clear="right"/>
 
 ---
 
-## Digital Headquarters
+## ⚡ What I Build With
 
-This repository is the public index for my work, learning, useful resources, and curated knowledge.
+<div align="center">
 
-| Area | Explore |
+  **Frontend & Languages**
+
+  <img src="https://skillicons.dev/icons?i=react,js,ts,html,css,vite,tailwind,bootstrap" alt="Frontend skills" />
+
+  <br/><br/>
+
+  **Backend, CMS & Data**
+
+  <img src="https://skillicons.dev/icons?i=php,wordpress,nodejs,laravel,mysql,mongodb" alt="Backend and database skills" />
+
+  <br/><br/>
+
+  **Tools, Platforms & Workflow**
+
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux,windows,docker,aws" alt="Tools and platforms" />
+
+  <br/><br/>
+
+  **AI-Assisted Development**
+
+  <img src="https://img.shields.io/badge/ChatGPT-111111?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT"/>
+  <img src="https://img.shields.io/badge/Claude-111111?style=flat-square&logo=anthropic&logoColor=D4A27F" alt="Claude"/>
+  <img src="https://img.shields.io/badge/Lovable-111111?style=flat-square&logo=lovable&logoColor=FF6B6B" alt="Lovable"/>
+  <img src="https://img.shields.io/badge/Bolt.new-111111?style=flat-square&logo=stackblitz&logoColor=white" alt="Bolt"/>
+
+</div>
+
+<sub>Tools listed reflect a mix of regular use and hands-on experience; depth varies by technology.</sub>
+
+---
+
+## 🚀 Selected Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 CraftC</h3>
+      <p>A beginner-focused C/C++ learning platform with structured lessons and practical learning resources.</p>
+      <a href="https://ashutoshpalhare.github.io/craftc/">Live Demo</a> · <a href="https://github.com/ashutoshpalhare/craftc">Source Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔎 RepoLens</h3>
+      <p>A GitHub repository explorer for understanding repositories, branches, files, and project activity.</p>
+      <a href="https://ashutoshpalhare.github.io/RepoLens/">Live Demo</a> · <a href="https://github.com/ashutoshpalhare/RepoLens">Source Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🪐 AP VERSE</h3>
+      <p>A visual personal universe and gallery experience, built as a client-side web project.</p>
+      <a href="https://ashutoshpalhare.github.io/ap-verse/">Live Demo</a> · <a href="https://github.com/ashutoshpalhare/ap-verse">Source Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧰 AP Digital Headquarters</h3>
+      <p>This repository: a curated home for my projects, open-source work, developer resources, and AP Vault knowledge base.</p>
+      <a href="https://github.com/ashutoshpalhare/ashutoshpalhare">Explore Repository</a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <a href="https://github.com/ashutoshpalhare?tab=repositories"><img src="https://img.shields.io/badge/Explore-All%20Repositories-FF7139?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/></a>
+</div>
+
+---
+
+## 🏛️ AP Digital Headquarters
+
+This profile repository is more than a README — it is the public index for my work, learning, and curated knowledge.
+
+| Space | What's inside |
 |---|---|
-| **[AP Vault](./AP-VAULT/README.md)** | Personal knowledge base with 15 organized collections |
-| **[Projects](./PROJECTS/README.md)** | Products, experiments, case studies, and build notes |
-| **[Open Source](./OPEN-SOURCE/README.md)** | Contributions, pull requests, reviews, and recognition |
-| **[Developer Resources](./DEVELOPER-RESOURCES/README.md)** | Guides, references, and resources worth sharing |
-| **[Brand & Profile](./BRAND/README.md)** | Professional biography, identity, and public profiles |
-
-## What I Work With
-
-- **Frontend:** React, JavaScript, TypeScript, HTML, CSS
-- **Backend & CMS:** PHP, WordPress, REST APIs; hands-on exploration of Node.js and Laravel
-- **Data:** MySQL, SQL, MongoDB
-- **Workflow:** Git, GitHub, Vite, modern deployment platforms
-- **AI-assisted building:** ChatGPT, Claude, Lovable, Bolt and related tools
-
-This is a working profile, not a claim that every listed technology has the same depth of production experience.
-
-## Selected Work
-
-- [CraftC](https://ashutoshpalhare.github.io/craftc/) — beginner-focused C/C++ learning platform
-- [RepoLens](https://ashutoshpalhare.github.io/RepoLens/) — GitHub repository exploration tool
-- [AP VERSE](https://ashutoshpalhare.github.io/ap-verse/) — visual personal universe
-- [Explore my repositories](https://github.com/ashutoshpalhare?tab=repositories)
-
-## Repository Principles
-
-- Knowledge belongs in concise, cross-linked Markdown.
-- Images, documents, apps, and other assets are referenced through source links instead of stored as binaries.
-- Imported and OCR-derived information is checked, categorized, and labelled when uncertain.
-- No credentials, private documents, or sensitive personal data belong in this public repository.
-- Automated checks help keep Markdown and internal links healthy.
+| 🧠 **[AP Vault](./AP-VAULT/README.md)** | 15 organized collections for knowledge, links, learning, and ideas |
+| 🛠️ **[Projects](./PROJECTS/README.md)** | Product work, experiments, case studies, and build notes |
+| 🤝 **[Open Source](./OPEN-SOURCE/README.md)** | Contributions, pull requests, reviews, and recognition |
+| 📚 **[Developer Resources](./DEVELOPER-RESOURCES/README.md)** | Guides, references, and useful resources |
+| 👤 **[Brand & Profile](./BRAND/README.md)** | Professional bio, identity, and public profile information |
 
 ---
 
-*Build useful things. Keep learning. Share what helps others.*
+## 📈 GitHub Activity
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ashutoshpalhare&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF813F&icon_color=FF813F&text_color=E6E6E6&rank_icon=github" alt="GitHub profile statistics"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashutoshpalhare&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF813F&text_color=E6E6E6" alt="Most used languages"/>
+</div>
+
+<div align="center">
+  <img width="72%" src="https://streak-stats.demolab.com?user=ashutoshpalhare&hide_border=true&background=0D1117&ring=FF813F&fire=FF813F&currStreakLabel=FF813F&sideLabels=E6E6E6&dates=999999&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/>
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/ashutoshpalhare/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:ap4education@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://ashutoshpalhare.github.io/"><img src="https://img.shields.io/badge/Portfolio-Explore-FF7139?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/></a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=ashutoshpalhare&label=PROFILE%20VIEWS&color=FF7139&style=flat-square" alt="Profile views"/>
+  <br/><br/>
+  <i>Build useful things. Keep learning. Share what helps others.</i>
+  <br/>
+  <b>Thanks for visiting — see you in the next commit. 🚀</b>
+</div>
