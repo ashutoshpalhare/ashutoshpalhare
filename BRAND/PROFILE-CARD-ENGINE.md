@@ -13,7 +13,7 @@ This repository renders a small set of self-hosted SVG cards from the public Git
 
 The renderer queries GitHub GraphQL with the workflow's \`GITHUB_TOKEN\`. It does not scrape the achievements page and does not generate sample values. If the API is unavailable, the cards show an explicit unavailable state instead of invented metrics.
 
-Language percentages are calculated from the language byte counts returned for the first 100 public repositories owned by the account. They are an estimate of this visible repository sample, not a claim about all code ever written.
+Language percentages are calculated from the language byte counts returned for the first 100 public repositories owned by the account. They are an estimate of this visible repository sample, not a claim about all code ever written. The activity card shows only supported recent public event types (up to five); it is not a complete contribution history. The featured-project card uses a short curated list and displays live repository metadata for matches returned by GitHub.
 
 ## Automation
 
