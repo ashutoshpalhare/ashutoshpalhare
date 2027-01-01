@@ -33,11 +33,38 @@ I use AI-assisted tools to accelerate exploration and implementation—not to ou
 
 ## Selected Work
 
-<div align="center">
-  <img src="./BRAND/cards/projects.svg" width="100%" alt="Selected public projects with repository metadata from GitHub" />
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ashutoshpalhare.github.io/craftc/"><img src="./BRAND/assets/projects/craftc.svg" width="48" height="48" align="left" alt="CraftC icon" /></a>
+      <strong><a href="https://ashutoshpalhare.github.io/craftc/">CraftC</a></strong><br/>
+      <sub>Structured C/C++ learning platform with lessons and practice.</sub><br/><br/>
+      <a href="https://ashutoshpalhare.github.io/craftc/">Live Demo ↗</a> · <a href="https://github.com/ashutoshpalhare/craftc">Source Code ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ashutoshpalhare.github.io/RepoLens/"><img src="./BRAND/assets/projects/repolens.svg" width="48" height="48" align="left" alt="RepoLens icon" /></a>
+      <strong><a href="https://ashutoshpalhare.github.io/RepoLens/">RepoLens</a></strong><br/>
+      <sub>Browser-based GitHub repository explorer for developers.</sub><br/><br/>
+      <a href="https://ashutoshpalhare.github.io/RepoLens/">Live Demo ↗</a> · <a href="https://github.com/ashutoshpalhare/RepoLens">Source Code ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ashutoshpalhare.github.io/verse/"><img src="./BRAND/assets/projects/verse.svg" width="48" height="48" align="left" alt="AP VERSE icon" /></a>
+      <strong><a href="https://ashutoshpalhare.github.io/verse/">AP VERSE</a></strong><br/>
+      <sub>A cinematic, client-side visual gallery and personal web experience.</sub><br/><br/>
+      <a href="https://ashutoshpalhare.github.io/verse/">Live Demo ↗</a> · <a href="https://github.com/ashutoshpalhare/verse">Source Code ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ashutoshpalhare.github.io/SmritiTab/"><img src="./BRAND/assets/projects/smrititab.svg" width="48" height="48" align="left" alt="SmritiTab icon" /></a>
+      <strong><a href="https://ashutoshpalhare.github.io/SmritiTab/">SmritiTab</a></strong><br/>
+      <sub>A customizable Chrome new-tab productivity workspace.</sub><br/><br/>
+      <a href="https://ashutoshpalhare.github.io/SmritiTab/">Live Demo ↗</a> · <a href="https://github.com/ashutoshpalhare/SmritiTab">Source Code ↗</a>
+    </td>
+  </tr>
+</table>
 
-Explore the [project index](./PROJECTS/README.md) for project notes, live demos, and canonical repositories.
+Explore the [complete project index](./PROJECTS/README.md) for more builds and notes.
 
 ## GitHub Activity
 
