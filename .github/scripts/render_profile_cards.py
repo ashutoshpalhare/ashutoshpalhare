@@ -181,7 +181,7 @@ def render_overview(user: dict) -> str:
     stars = sum(r["stargazerCount"] for r in repos)
     body = f'''<text x="55" y="112" fill="{ORANGE}" font-size="12" font-family="Arial" letter-spacing="2">BUILDER PROFILE</text>
 <text x="55" y="155" fill="{TEXT}" font-size="34" font-weight="700" font-family="Arial">{esc(name)}</text>
-<text x="55" y="184" fill="{MUTED}" font-size="15" font-family="Arial">{esc(bio[:100])}</text>
+<text x="55" y="184" fill="{MUTED}" font-size="14" font-family="Arial">{esc((bio[:76].rstrip() + "…") if len(bio) > 76 else bio)}</text>
 <text x="55" y="224" fill="{TEXT}" font-size="13" font-family="Arial">{len(repos)} public owned repositories</text>
 <text x="330" y="224" fill="{TEXT}" font-size="13" font-family="Arial">{stars} stars</text>
 <text x="500" y="224" fill="{TEXT}" font-size="13" font-family="Arial">{followers} followers</text>
